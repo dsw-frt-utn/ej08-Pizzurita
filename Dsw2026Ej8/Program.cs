@@ -1,4 +1,5 @@
 ﻿using Dsw2026Ej8.Problema_1;
+using Dsw2026Ej8.Problema_2;
 
 namespace Dsw2026Ej8
 {
@@ -6,6 +7,7 @@ namespace Dsw2026Ej8
     {
         static void Main(string[] args)
         {
+            /*
             Console.WriteLine("Hello, World!");
 
             ProductHelper phelper = new ProductHelper();
@@ -18,6 +20,12 @@ namespace Dsw2026Ej8
 
             Console.WriteLine("--- Resultado de la prueba ---");
             Console.WriteLine(resultado); 
+            */
+            Problema2 problema = new Problema2();   
+
+            string resultado = problema.CrearResumenVenta(10, "Teclado", 2, 1500);
+            Console.WriteLine(resultado);
+
 
         }
     }
