@@ -1,10 +1,24 @@
-﻿namespace Dsw2026Ej8
+﻿using Dsw2026Ej8.Problema_1;
+
+namespace Dsw2026Ej8
 {
     internal class Program
     {
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
+
+            ProductHelper phelper = new ProductHelper();
+
+            long codigoPrueba = 58966;
+            string descripcionPrueba = "Notebook HP";
+            decimal precioPrueba = 121200.50m; 
+
+            string resultado = phelper.ObtenerEtiquetaProducto(codigoPrueba, descripcionPrueba, precioPrueba);
+
+            Console.WriteLine("--- Resultado de la prueba ---");
+            Console.WriteLine(resultado); 
+
         }
     }
 }
