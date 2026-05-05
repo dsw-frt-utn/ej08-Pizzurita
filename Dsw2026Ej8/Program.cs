@@ -3,6 +3,7 @@ using Dsw2026Ej8.Problema_2;
 using Dsw2026Ej8.Problema_3;
 using Dsw2026Ej8.Problema_4;
 using Dsw2026Ej8.Problema_5;
+using Dsw2026Ej8.Problema_6;
 namespace Dsw2026Ej8
 {
     internal class Program
@@ -57,6 +58,9 @@ namespace Dsw2026Ej8
             Console.WriteLine(problema.ObtenerImporteFinal(ventaMinorista));
             Console.WriteLine(problema.ObtenerImporteFinal(ventaMayorista));
             */
+            Problema6 problema = new Problema6();
+
+            string resultado = problema.NormalizarCodigoProducto(" ab 123 x ");
         }
     }
 }
