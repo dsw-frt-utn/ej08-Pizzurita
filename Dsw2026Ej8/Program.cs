@@ -1,6 +1,7 @@
 ﻿using Dsw2026Ej8.Problema_1;
 using Dsw2026Ej8.Problema_2;
 using Dsw2026Ej8.Problema_3;
+using Dsw2026Ej8.Problema_4;
 namespace Dsw2026Ej8
 {
     internal class Program
@@ -28,7 +29,7 @@ namespace Dsw2026Ej8
             Console.WriteLine(resultado);
             */
 
-
+            /*
             Product p = new Product(1, "Mouse", 1000);
 
             Problema3 problema = new Problema3();
@@ -36,7 +37,13 @@ namespace Dsw2026Ej8
             string resultado = problema.CompararCopias(5, p);
 
             Console.WriteLine(resultado);
+            */
+            Problema4 problema = new Problema4();
 
+            double resultado1 = problema.CalcularPromedio(8, 10, null);
+            double resultado2 = problema.CalcularPromedio(8, -1, 10);
+            Console.WriteLine("Prueba 1: " + resultado1);
+            Console.WriteLine("Prueba 2: " + resultado2);
         }
     }
 }
