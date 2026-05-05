@@ -1,6 +1,6 @@
 ﻿using Dsw2026Ej8.Problema_1;
 using Dsw2026Ej8.Problema_2;
-
+using Dsw2026Ej8.Problema_3;
 namespace Dsw2026Ej8
 {
     internal class Program
@@ -21,11 +21,21 @@ namespace Dsw2026Ej8
             Console.WriteLine("--- Resultado de la prueba ---");
             Console.WriteLine(resultado); 
             */
+            /*
             Problema2 problema = new Problema2();   
 
             string resultado = problema.CrearResumenVenta(10, "Teclado", 2, 1500);
             Console.WriteLine(resultado);
+            */
 
+
+            Product p = new Product(1, "Mouse", 1000);
+
+            Problema3 problema = new Problema3();
+
+            string resultado = problema.CompararCopias(5, p);
+
+            Console.WriteLine(resultado);
 
         }
     }
